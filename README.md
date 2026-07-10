@@ -15,7 +15,7 @@ Installation & Setup
 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/windows-security-monitor.git
+git clone https://github.com/xPazis/windows-security-monitor.git
 cd windows-security-monitor
 ```
 
