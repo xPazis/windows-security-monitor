@@ -48,7 +48,3 @@ Run the provided PowerShell trigger commands as an Administrator to register the
 Security Disclaimer
 
 The password.txt file is encrypted using the Windows Data Protection API (DPAPI). It can only be decrypted by the exact user account on the exact machine where it was generated. It is safe from external extraction but should always be included in your .gitignore file.
-
-License
-
-This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) License. See the LICENSE file for details.
